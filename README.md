@@ -1,5 +1,8 @@
 # Semantic Deployment, 2024 Edition
 
+> [!IMPORTANT]
+> There's a newer version of this guide: [Semantic Deployment, 2027 Edition](https://github.com/zeke/semantic-deployment-in-2027). The setup below uses long-lived GitHub and npm tokens. npm revoked classic tokens in December 2025, and 2FA-bypass granular tokens lose the ability to publish directly around January 2027, so this recipe will stop working. The 2027 edition uses npm trusted publishing instead, with no tokens to store.
+
 This is an opinionated workflow for automating away some of the tedium of releasing versioned software.
 
 It combines [SemVer](https://semver.org), [Conventional Commits](https://www.conventionalcommits.org), [GitHub Actions](https://github.com/features/actions), [Release Please](https://github.com/googleapis/release-please), and [Semantic Pull Request](https://github.com/amannn/action-semantic-pull-request).
